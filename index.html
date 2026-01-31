@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="maindiv">
+        <nav class="navbar">
+            <h1 class="box1"> Weather report</h1>
+             </nav>
+             <div id="datebox">
+            <div class="box1"> August 20203|10:15</div>
+       </div>
+        <div class="main_container">
+            <div class="main">
+                <h1 id="tem">26°</h1>
+                <h2>Kolkata</h2>
+                <p>Cloudy</p>
+            </div>
+            <div class="container">
+                <input class="form" type="text" placeholder="search city" id="cityInput">
+                <ul class="city_list">
+                    <li class="list_item" onclick="apicall('Manchester')">Manchester</li>
+                    <li class="list_item" onclick="apicall('delhi')">Delhi</li>
+                    <li class="list_item" onclick="apicall('kolkata')">kolkata</li>
+
+                    <li class="list_item" onclick="apicall('Tokyo')">Tokyo</li>
+                    <li class="list_item" onclick="apicall('San Francisco')">San Francisco</li>
+                    <li class="list_item" onclick="apicall('mumbai')">Mumbai</li>
+                    <div class="head">Weather Details</div>
+                    <div class="head_list">
+                        <div class="cloud">Cloudy 0%</div>
+                        <div class="Humidity">Humidity 55%</div>
+                        <div class="Wind">Wind 10km/h</div>
+                    </div>
+
+            </div>
+        </div>
+
+
+    </div>
+    </ul>
+    </div>
+    </nav>
+    </div>
+
+</body>
+<script src="main.js"></script>
+
+</html>

@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.maindiv{
+background-image: url('image.jpg'); 
+background-size: cover;
+background-repeat: no-repeat;
+transition: 0.5s ease-in-out all;
+min-height: 100vh;
+width: 100%; 
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.container{
+    width: 500px;
+    height: 500px;
+    padding: 20px;
+   margin-top: -48px;
+    background:  rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 10px;;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    width: 65%;
+    color: white;
+    padding: 40px;
+}
+
+.form{
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    outline: none;
+}
+.city_list{
+    list-style: none;
+    margin: 20px 0;
+    font-size: 18px;
+    
+    color: rgb(18, 17, 17);
+    padding: 10px;
+
+}
+.weather_info {
+    margin-top: 50px; 
+    color: white;
+}
+
+.head {
+    font-size: 20px;
+    margin-bottom: 10px; 
+    text-decoration: underline;
+}
+.main_container{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+   
+}
+.list_item{
+    margin-bottom: 20px;
+}
+.head{
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.cloud, .Humidity, .Wind{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.main{
+    width: 65%;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.box1{
+    color: white;
+    text-align: left;
+}
+.head_list{
+   display: flex;
+    flex-direction: column; /* Stacks items vertically */
+    gap: 15px;              /* Adds space between the items */
+    margin-bottom: 20px;
+}
